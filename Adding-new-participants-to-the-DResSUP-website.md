@@ -1,5 +1,5 @@
 ## Setup
-Today we'll be modifying the [DResSUP](http://dressup.library.ucla.edu/) website to include a page about each of you guys, the participants. To do this, we'll practice using some the git commands that we've learned so far and apply them on the repository that hosts the website. First, we'll want to clone the [DResSUP repository](https://github.com/bensonhan/dressupucla.github.io) to your local machine. Open up the command prompt (Windows) or terminal (Mac) and type in the following commands:
+Today we'll be modifying the [DResSUP](http://dressup.library.ucla.edu/) website to include a page about each of you guys, the participants. To do this, we'll practice using some the git commands that we've learned so far and apply them on the repository that hosts the website. First, we'll want to fork the [DResSUP repository](https://github.com/bensonhan/dressupucla.github.io) to your own Github account. The fork button should be top right of the repository page. Next   Open up the command prompt (Windows) or terminal (Mac) and type in the following commands:
 
 ```
 git clone https://github.com/bensonhan/dressupucla.github.io.git
