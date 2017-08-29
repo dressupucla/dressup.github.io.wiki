@@ -74,7 +74,7 @@ When you're happy with the way your page looks it's time to push the changes to 
 ```
 git add -A
 git commit -am "Write the changes you made here!"
-git pull upstream master
+git pull
 git push
 ```
 
