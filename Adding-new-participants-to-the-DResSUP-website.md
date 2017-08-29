@@ -1,5 +1,5 @@
 ## Setup
-Today we'll be modifying the [DResSUP](http://dressup.library.ucla.edu/) website to include a page about each of you guys, the participants. To do this, we'll practice using some the git commands that we've learned so far and apply them on the repository that hosts the website. First, we'll want to fork the [DResSUP repository](https://github.com/bensonhan/dressupucla.github.io) to your own Github account. The fork button should be top right of the repository page. Next   Open up the command prompt (Windows) or terminal (Mac) and type in the following commands:
+Today we'll be modifying the [DResSUP](http://dressup.library.ucla.edu/) website to include a page about each of you guys, the participants. To do this, we'll practice using some the git commands that we've learned so far and apply them on the repository that hosts the website. First, we'll want to fork the [DResSUP repository](https://github.com/bensonhan/dressupucla.github.io) to your own Github account. The fork button should be top right of the repository page. Next, we'll want to clone the repository from your account to your local machine. Open up the command prompt (Windows) or terminal (Mac) and type in the following commands:
 
 ```
 git clone https://github.com/bensonhan/dressupucla.github.io.git
@@ -74,4 +74,4 @@ git pull
 git push
 ```
 
-In between the pull and push commands some errors might pop up. Don't worry! This is one of the most important parts of the process. If another contributor made a change to the repository while you were and there were conflicts this is where that gets sorted out. Follow the instructions to find which file the conflicts were in and fix them how you see fit. Then use the `git commit` command once more and you should be good to push!
+In between the pull and push commands some errors might pop up. Don't worry! This is one of the most important parts of the process. If another contributor made a change to the repository while you were and there were conflicts this is where that gets sorted out. Follow the instructions to find which file the conflicts were in and fix them how you see fit. Then use the `git commit` command once more and you should be good to push! The final step to make your changes live on the website will be to make a pull request on the [DResSUP repository](https://github.com/dressupucla/dressupucla.github.io) to pull your changes. If there are no conflicts and everything looks good Dawn will merge the request and your page will be added!
